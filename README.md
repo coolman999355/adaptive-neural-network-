@@ -64,7 +64,7 @@ python thinktwice/predict.py path/to/image.png 15
 - [x] Compare adaptive and single-model inference
 - [x] Confidence-based switching
 - [x] Latency and memory checks (nano → small)
-- [ ] Add medium to `predict.py`
+- [x ] Add medium to `predict.py`
 - [ ] Repeat timing runs
 - [ ] Test on Raspberry Pi 4
 - [ ] Measure memory and power use
