@@ -10,9 +10,9 @@ The Adaptive Neural Network Execution Engine is an intelligent inference system 
 
 Instead of executing the same neural network for every input, the system dynamically selects between three models:
 
-- **Small model:** Lower computational cost and faster inference.
-- **Medium model:** Balanced computational cost and accuracy.
-- **Large model:** Higher computational cost with the potential for better prediction accuracy.
+- **nano:** Lower computational cost and faster inference.
+- **small:** Higher computational cost with the potential for better prediction accuracy..
+
 
 The execution engine evaluates each input and determines whether the current model provides a sufficiently confident prediction or whether additional computation is necessary.
 
@@ -41,7 +41,7 @@ The objective is to avoid unnecessary computation while maintaining acceptable c
              Input Image
                   |
                   v
-           Small Classifier
+           nano Classifier
                   |
                   v
           Confidence Evaluation
@@ -51,20 +51,20 @@ The objective is to avoid unnecessary computation while maintaining acceptable c
       Confident       Uncertain
           |               |
           v               v
-       Prediction    Medium Classifier
+       Prediction    small Classifier
                           |
                           v
                   Confidence Evaluation
                           |
-                    +-----+-----+
-                    |           |
-                Confident   Uncertain
-                    |           |
-                    v           v
-                Prediction  Large Classifier
-                                |
-                                v
-                         Final Prediction
+                    +-----+
+                    |           
+                Confident  
+                    |           
+                    v           
+                Prediction 
+                               
+                                
+                        
 ```
 
 ## Adaptive Execution Strategy
@@ -87,9 +87,8 @@ The system will investigate three model configurations:
 
 | Model | Role |
 |---|---|
-| Small | Fast initial inference |
-| Medium | Intermediate inference |
-| Large | Higher-capacity inference |
+| nano | Fast initial inference |
+| small | Higher-capacity inference |
 
 All models will be evaluated under consistent experimental conditions.
 
